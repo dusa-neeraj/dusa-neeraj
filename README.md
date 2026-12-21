@@ -1,13 +1,20 @@
 # 💫 About Me:
-🎓 B.Tech Data Science student | Aspiring Software Engineer
-🚀 Building **AUREX** — an Autonomous AI Research & Decision-Making Agent
-💡 Developed **InsightForge AI** — an AI-powered data analysis platform
-🌱 Currently learning **DSA, SQL, Python, Machine Learning & Generative AI**
-💻 Exploring **Full-Stack Development, FastAPI, React & TypeScript**
-🧠 Passionate about **Agentic AI, AI/ML and solving real-world problems**
-🤝 Interested in **Open Source Contributions, Hackathons & Tech Collaborations**
-⚡ Believe in learning by building, experimenting and solving problems every day!y
 
+🎓 B.Tech Data Science student | Aspiring Software Engineer
+
+🚀 Building **AUREX** — an Autonomous AI Research & Decision-Making Agent
+
+💡 Developed **InsightForge AI** — an AI-powered data analysis platform
+
+🌱 Currently learning **DSA, SQL, Python, Machine Learning & Generative AI**
+
+💻 Exploring **Full-Stack Development, FastAPI, React & TypeScript**
+
+🧠 Passionate about **Agentic AI, AI/ML and solving real-world problems**
+
+🤝 Interested in **Open Source Contributions, Hackathons & Tech Collaborations**
+
+⚡ Believe in learning by building, experimenting and solving problems every day!
 
 ## 🌐 Socials:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/neeraj-dusa-b44ba7386?) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:neerajdusa19@gmail.com) 
